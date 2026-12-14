@@ -1,6 +1,21 @@
-# Planned
+# Coming soon
 
 What we are working on next.
+
+<!--
+Badges: [Shipping soon] = built and in testing, [Next up] = in progress, [Planned] = on the roadmap.
+Plain language, no vendor names, no dates we have not committed to.
+-->
+
+## Home page tour
+[Shipping soon]
+
+A product video, a short looping reel, pricing, answers to common questions, and a contact form, all on the home page.
+
+## Faster search and showings
+[Shipping soon]
+
+Search by ZIP code from the header, and a cleaner My Showings page with one-tap accept, decline, and cancel. New bookings appear without refreshing the page.
 
 ## Chat
 [Next up]

@@ -1,0 +1,18 @@
+---
+description: Conventions for the public Releases, Updates, and Coming soon page in docs/
+alwaysApply: true
+---
+
+# Public changelog
+
+`docs/` is public. Follow README.md "Public changelog" when editing it.
+
+- **Updates** (`docs/updates.md`, first and default tab, for business readers): a plain-language summary of each month. No PR links.
+- **Releases** (`docs/releases.md`, for developers): PRs merged to `main` in `houzed-ai` and `houzed-agent`, by month, under Enhancements, AI Skills, and Bug fixes. Link the PRs. Work only on `dev` goes in Coming soon as `[Shipping soon]`.
+- Keep only the three most recent months in `releases.md`. Move older months, unchanged, to the top of `docs/releases-archive.md`.
+- **Coming soon** (`docs/coming-soon.md`): `[Shipping soon]`, `[Next up]`, `[Planned]`.
+
+Neutral wording, always:
+- Never name a vendor. Write "auth provider", "listing data source", "identity verification provider", "payments provider", "messaging provider", "analytics provider", or "cloud host".
+- No internal details: env vars, secrets, endpoints, tables, infrastructure, CI, telemetry, design memos, customer or teammate names, emails, pricing.
+- Run `./scripts/check-copy.sh` before committing.
